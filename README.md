@@ -1,97 +1,144 @@
-<!--
-  Profile README for hanshika1706
-  Dynamic elements: typing headline, live GitHub stats, contribution snake.
--->
-
 <div align="center">
 
-<img src="assets/terminal.svg" alt="Building ideas into code" width="100%" />
+<img src="assets/cyber-hero.svg" width="100%" alt="Hanshika — developer profile animated cyberpunk header" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=DM+Mono&weight=500&size=20&duration=2800&pause=900&color=5EE7F5&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Building+%26+learning+every+day;Exploring+AI%2FML+%26+Software+Engineering" alt="Typing animation" />
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=500&color=5EE7F5&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=90&lines=%3E+Building+ideas+into+code;%3E+Exploring+AI+%7C+ML+%7C+Software;%3E+Learning.+Shipping.+Leveling+up." alt="Animated developer headlines" />
 </a>
 
-# Hi, I'm Hanshika 👋
+<br/>
 
-### Computer Science Engineering Student | Developer | AI/ML Explorer
+<a href="https://hanshika1706.github.io"><img src="https://img.shields.io/badge/ENTER_MY_PORTFOLIO-0B1020?style=for-the-badge&logo=googlechrome&logoColor=5EE7F5&labelColor=111827" /></a>
+<a href="https://github.com/hanshika1706?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-0B1020?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=111827" /></a>
 
-I enjoy building practical software, exploring how intelligent systems work, and turning everyday problems into useful projects.
-
-[![GitHub](https://img.shields.io/badge/GitHub-hanshika1706-111827?style=for-the-badge&logo=github)](https://github.com/hanshika1706)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-0b1020?style=for-the-badge&logo=vercel&logoColor=5ee7f5)](https://hanshika1706.github.io)
+<img src="https://komarev.com/ghpvc/?username=hanshika1706&style=for-the-badge&color=7C3AED&label=PROFILE+SCANS" alt="Profile views" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:7C3AED,100:EC4899&height=3&section=header" width="100%" />
 
-## `whoami`
+## <img src="https://img.shields.io/badge/01-ABOUT_ME-111827?style=flat-square&labelColor=06B6D4" />
 
-- 🎓 B.Tech Computer Science & Engineering student at **BML Munjal University**
-- 💻 Interested in **AI/ML, software engineering, and full-stack development**
-- 🌱 Currently strengthening Python, problem-solving, and machine learning fundamentals
-- 🛠️ I like learning by building and improving real projects
-- 🤝 Open to collaborating on beginner-friendly, meaningful tech projects
+```yaml
+name: Hanshika
+role: Computer Science Engineering Student
+university: BML Munjal University
+focus:
+  - Artificial Intelligence & Machine Learning
+  - Software Engineering
+  - Full-stack Development
+currently_learning:
+  - Python problem-solving
+  - Machine Learning fundamentals
+  - Data Structures & Algorithms
+```
 
-## Tech I'm exploring
+I like building practical software, exploring intelligent systems, and turning everyday problems into useful projects. My current focus is strengthening fundamentals while shipping projects that solve real problems.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-0b1020?style=flat-square&logo=python&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/JavaScript-0b1020?style=flat-square&logo=javascript&logoColor=facc15" />
-  <img src="https://img.shields.io/badge/React-0b1020?style=flat-square&logo=react&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/Node.js-0b1020?style=flat-square&logo=nodedotjs&logoColor=4ade80" />
-  <img src="https://img.shields.io/badge/Express-0b1020?style=flat-square&logo=express&logoColor=e5e7eb" />
-  <img src="https://img.shields.io/badge/MongoDB-0b1020?style=flat-square&logo=mongodb&logoColor=4ade80" />
-  <img src="https://img.shields.io/badge/HTML5-0b1020?style=flat-square&logo=html5&logoColor=fb923c" />
-  <img src="https://img.shields.io/badge/CSS3-0b1020?style=flat-square&logo=css3&logoColor=60a5fa" />
-  <img src="https://img.shields.io/badge/Git-0b1020?style=flat-square&logo=git&logoColor=f97316" />
-</p>
-
-## Featured projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [WayWise](https://github.com/hanshika1706/WayWise) | Full-stack commuting platform for route exploration and fare comparison. | React, Node.js, Express, MongoDB, Mappls |
-| [LinkedIn Sentiment & Keyword Analyzer](https://github.com/hanshika1706/LinkedIn-Sentiment-Keyword-Analyzer) | Analyses text sentiment and visualises frequently discussed topics. | Python, TextBlob, WordCloud, Matplotlib |
-| [Net4Ever](https://github.com/hanshika1706/net4ever-site) | Broadband billing dashboard with customer renewal and payment tracking features. | HTML, CSS, JavaScript, Firebase |
-| [Student Management Backend](https://github.com/hanshika1706/student-management-backend) | Backend project for student management. | Backend development |
-| [Python Mini Projects](https://github.com/hanshika1706/python-mini-projects) | Organised collection of Python exercises and command-line utilities. | Python |
-
-## GitHub activity
+## <img src="https://img.shields.io/badge/02-TECH_STACK-111827?style=flat-square&labelColor=7C3AED" />
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=hanshika1706&show_icons=true&hide_border=true&bg_color=0d1117&title_color=5ee7f5&icon_color=a78bfa&text_color=c9d1d9&ring_color=f472b6" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanshika1706&layout=compact&hide_border=true&bg_color=0d1117&title_color=5ee7f5&text_color=c9d1d9" alt="Most used languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=hanshika1706&theme=dark&hide_border=true&background=0D1117&ring=5EE7F5&fire=F472B6&currStreakLabel=5EE7F5" alt="GitHub contribution streak" />
+<img src="https://skillicons.dev/icons?i=python,java,js,react,nodejs,express,mongodb,html,css,git,github,vscode&perline=6&theme=dark" alt="Technology icons" />
 
 </div>
 
-## Contribution activity
+## <img src="https://img.shields.io/badge/03-FEATURED_BUILDS-111827?style=flat-square&labelColor=EC4899" />
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ WayWise
+A full-stack commuting platform for route exploration and fare comparison.
+
+**Stack:** React · Node.js · Express · MongoDB · Mappls
+
+[↗ View repository](https://github.com/hanshika1706/WayWise)
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ LinkedIn Sentiment Analyzer
+Analyses text sentiment and visualises frequently discussed topics.
+
+**Stack:** Python · TextBlob · WordCloud · Matplotlib
+
+[↗ View repository](https://github.com/hanshika1706/LinkedIn-Sentiment-Keyword-Analyzer)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Net4Ever
+Broadband billing dashboard with customer renewal and payment tracking features.
+
+**Stack:** HTML · CSS · JavaScript · Firebase
+
+[↗ View repository](https://github.com/hanshika1706/net4ever-site)
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ Python Mini Projects
+A growing collection of Python exercises and command-line utilities.
+
+**Stack:** Python
+
+[↗ View repository](https://github.com/hanshika1706/python-mini-projects)
+
+</td>
+</tr>
+</table>
+
+## <img src="https://img.shields.io/badge/04-GITHUB_ANALYTICS-111827?style=flat-square&labelColor=06B6D4" />
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hanshika1706/hanshika1706/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph" width="100%" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=hanshika1706&show_icons=true&include_all_commits=true&hide_border=true&bg_color=080D1A&title_color=5EE7F5&icon_color=C084FC&text_color=DCE7F5&rank_icon=github" alt="GitHub stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanshika1706&layout=donut-vertical&hide_border=true&bg_color=080D1A&title_color=5EE7F5&text_color=DCE7F5" alt="Most used languages" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=hanshika1706&bg_color=080D1A&color=5EE7F5&line=8B5CF6&point=F472B6&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
+
+<br/>
+
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=hanshika1706&theme=onestar&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=hanshika1706&theme=transparent&hide_border=true&background=080D1A&ring=5EE7F5&fire=F472B6&currStreakLabel=5EE7F5&sideLabels=C4B5FD&dates=94A3B8" alt="Contribution streak" />
 
 </div>
 
-## Beyond the code
-
-- Student leadership and organising committee experience
-- Interested in hackathons, collaborative projects, and learning communities
-- Always looking for opportunities to learn, build, and contribute
-
-## Find me
-
-<p>
-  <a href="https://github.com/hanshika1706"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://hanshika1706.github.io"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=5ee7f5" alt="Portfolio" /></a>
-</p>
-
----
+## <img src="https://img.shields.io/badge/05-CONTRIBUTION_ANIMATION-111827?style=flat-square&labelColor=7C3AED" />
 
 <div align="center">
 
-<sub>Curiosity-driven. Project-focused. Always learning.</sub>
+<img src="https://raw.githubusercontent.com/hanshika1706/hanshika1706/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake" />
+
+</div>
+
+## <img src="https://img.shields.io/badge/06-CURRENTLY_IN_MY_BUILD_LOG-111827?style=flat-square&labelColor=EC4899" />
+
+- Strengthening Python and problem-solving through consistent practice.
+- Learning machine learning fundamentals and building small experiments.
+- Improving my software engineering skills through end-to-end projects.
+- Looking for meaningful collaborations, hackathons, and internship opportunities.
+
+## <img src="https://img.shields.io/badge/07-LET'S_CONNECT-111827?style=flat-square&labelColor=06B6D4" />
+
+<div align="center">
+
+<a href="https://github.com/hanshika1706"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://hanshika1706.github.io"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=5EE7F5" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:7C3AED,100:EC4899&height=120&section=footer" width="100%" />
+
+<sub>「 Stay curious. Keep building. Make it count. 」</sub>
 
 </div>
