@@ -96,7 +96,7 @@ A growing collection of Python exercises and command-line utilities.
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=hanshika1706&show_icons=true&include_all_commits=true&hide_border=true&bg_color=080D1A&title_color=5EE7F5&icon_color=C084FC&text_color=DCE7F5&rank_icon=github" alt="GitHub stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=hanshika1706&show_icons=true&hide_border=true&bg_color=080D1A&title_color=5EE7F5&icon_color=C084FC&text_color=DCE7F5&rank_icon=github" alt="GitHub stats" />
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanshika1706&layout=donut-vertical&hide_border=true&bg_color=080D1A&title_color=5EE7F5&text_color=DCE7F5" alt="Most used languages" />
 
 <br/>
