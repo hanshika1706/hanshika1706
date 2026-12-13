@@ -1,11 +1,15 @@
 <!--
   Profile README for hanshika1706
-  Keep this focused on projects, learning, and engineering interests.
+  Dynamic elements: typing headline, live GitHub stats, contribution snake.
 -->
 
 <div align="center">
 
 <img src="assets/terminal.svg" alt="Building ideas into code" width="100%" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=DM+Mono&weight=500&size=20&duration=2800&pause=900&color=5EE7F5&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Building+%26+learning+every+day;Exploring+AI%2FML+%26+Software+Engineering" alt="Typing animation" />
+</a>
 
 # Hi, I'm Hanshika 👋
 
@@ -14,6 +18,7 @@
 I enjoy building practical software, exploring how intelligent systems work, and turning everyday problems into useful projects.
 
 [![GitHub](https://img.shields.io/badge/GitHub-hanshika1706-111827?style=for-the-badge&logo=github)](https://github.com/hanshika1706)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-0b1020?style=for-the-badge&logo=vercel&logoColor=5ee7f5)](https://hanshika1706.github.io)
 
 </div>
 
@@ -51,6 +56,25 @@ I enjoy building practical software, exploring how intelligent systems work, and
 | [Student Management Backend](https://github.com/hanshika1706/student-management-backend) | Backend project for student management. | Backend development |
 | [Python Mini Projects](https://github.com/hanshika1706/python-mini-projects) | Organised collection of Python exercises and command-line utilities. | Python |
 
+## GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=hanshika1706&show_icons=true&hide_border=true&bg_color=0d1117&title_color=5ee7f5&icon_color=a78bfa&text_color=c9d1d9&ring_color=f472b6" alt="GitHub profile statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanshika1706&layout=compact&hide_border=true&bg_color=0d1117&title_color=5ee7f5&text_color=c9d1d9" alt="Most used languages" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=hanshika1706&theme=dark&hide_border=true&background=0D1117&ring=5EE7F5&fire=F472B6&currStreakLabel=5EE7F5" alt="GitHub contribution streak" />
+
+</div>
+
+## Contribution activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/hanshika1706/hanshika1706/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph" width="100%" />
+
+</div>
+
 ## Beyond the code
 
 - Student leadership and organising committee experience
@@ -61,6 +85,7 @@ I enjoy building practical software, exploring how intelligent systems work, and
 
 <p>
   <a href="https://github.com/hanshika1706"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://hanshika1706.github.io"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=5ee7f5" alt="Portfolio" /></a>
 </p>
 
 ---
