@@ -49,6 +49,7 @@ I enjoy building practical software, exploring how intelligent systems work, and
 | [LinkedIn Sentiment & Keyword Analyzer](https://github.com/hanshika1706/LinkedIn-Sentiment-Keyword-Analyzer) | Analyses text sentiment and visualises frequently discussed topics. | Python, TextBlob, WordCloud, Matplotlib |
 | [Net4Ever](https://github.com/hanshika1706/net4ever-site) | Broadband billing dashboard with customer renewal and payment tracking features. | HTML, CSS, JavaScript, Firebase |
 | [Student Management Backend](https://github.com/hanshika1706/student-management-backend) | Backend project for student management. | Backend development |
+| [Python Mini Projects](https://github.com/hanshika1706/python-mini-projects) | Organised collection of Python exercises and command-line utilities. | Python |
 
 ## Beyond the code
 
